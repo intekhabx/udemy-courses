@@ -1,0 +1,38 @@
+Concurrency:
+  - ye CPU ke ek core pe hi run hota hai
+  - multiple task ke bich me cpu switch krte rhta h aur sabko execute krta hai
+  - isme multiple **threads** ho skte hai aur CPU un threads me switch krte rhta h aur kaam pura krta hai (ek thread means ek kaam)
+    Exp:-
+      Jaise ek user 2 kaam saath me kr rha h -
+      a. User kuch khaa rha h, khaane lagta h to likhna thoda der ke liye hold ho jata h
+      b. aur jab woh likhne lagta h to khaana thoda der ke liye hold ho jata h (niwala nhi le skta hai)
+        - user a aur b task me switch kr rha h
+        - khaana aur likhna (2 threads) and user switch kr rha h in dono me
+
+
+
+Parallelism:
+  - Ye CPU ke multiple core pe run hota hai
+  - multiple task alag alag core pe run hota hai, ek saath (parallel)
+  - isme multiple **processes** hote hai aur har process CPU ke different cores pe run krta hai (ek process means ek task)
+    Exp:-
+      Jaise 2 kaam saath me ho rhe ho independently
+      a. User song sun rha hai
+      b. User kuch likh rha h, dono kaam ek dusre se independently and parallely chll rha hai
+        - both task ek dusre se independent hai
+
+  
+
+Process vs threads:
+  - Chrome application ya koi software/code running ho rha hai, woh process hai
+  - OS ki nazar mein har running program ek process hai. 
+      Chrome chala → ek process. 
+      VS Code khola → ek process.
+      Python script run ki → ek process.
+
+  - Ek process ke multiple threads ho sakte hai
+      Chrome ke andar JS chal raha hai -> thread hai
+      network request ja rahi hai -> thread hai
+      UI paint ho rahi hai -> thread hai
+
+
